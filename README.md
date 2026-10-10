@@ -22,51 +22,61 @@ Not affiliated with Apple. Requires your own active Apple Music subscription (us
 ## Install
 
 ```bash
-pip install -r requirements.txt
+pip install git+https://github.com/worstgirlinamerica/lrc.git
 ```
+
+Or from a local clone:
+
+```bash
+git clone https://github.com/worstgirlinamerica/lrc.git
+cd lrc
+pip install .
+```
+
+This puts an `lrc` command on your PATH — no need to call `python lrc.py`.
 
 ## Usage
 
 First-time token setup (stores to `~/.config/lrc/config.json`, permissions locked to your user):
 
 ```bash
-python lrc.py setup
+lrc setup
 ```
 
 Or supply a token per-run without saving it:
 
 ```bash
-MUSIC_USER_TOKEN=xxxx python lrc.py <url>
+MUSIC_USER_TOKEN=xxxx lrc <url>
 ```
 
 Download lyrics:
 
 ```bash
-python lrc.py https://music.apple.com/us/album/xxxx/123456
+lrc https://music.apple.com/us/album/xxxx/123456
 ```
 
 Skip the interactive format picker and write everything:
 
 ```bash
-python lrc.py --format all <url>
+lrc --format all <url>
 ```
 
 Name the output to match a local audio file:
 
 ```bash
-python lrc.py --for-audio "~/Music/01 Track Name.mp3" <url>
+lrc --for-audio "~/Music/01 Track Name.mp3" <url>
 ```
 
 Write ISRC/metadata sidecars alongside the lyric files:
 
 ```bash
-python lrc.py --meta <url>
+lrc --meta <url>
 ```
 
 Check your setup:
 
 ```bash
-python lrc.py health
+lrc health
 ```
 
 ## Requirements

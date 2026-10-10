@@ -1,0 +1,80 @@
+# lrc
+
+A command-line tool that pulls word- or line-timed lyrics directly from Apple Music's catalog and exports them as standard lyric files.
+
+Not affiliated with Apple. Requires your own active Apple Music subscription (used only to authenticate your own requests — your token never leaves your machine). Intended for personal use.
+
+## Features
+
+- Accepts any `music.apple.com` song or album URL
+- Auto-discovers Apple's current web catalog token — no manual digging required
+- Authenticates with your own Apple Music user token, stored locally only
+- Exports three formats:
+  - **Enhanced LRC** — word-by-word timestamps (when Apple provides word/syllable sync)
+  - **Line LRC** — standard line-by-line timestamps
+  - **Raw TTML** — Apple's original timed-text markup, unmodified
+- **Album mode** — batch-downloads every track with a live progress bar and a results summary (timing type, ISRC, per-track success/failure)
+- **Single-track mode** — verbose breakdown: artist, ISRC, timing type, line/segment counts, export audit table
+- `--for-audio <file>` — names the output to match an existing local audio file, so media players auto-pair it
+- `--meta` — writes a JSON sidecar per track (ISRC, Apple catalog ID, artist/title/album, disc/track number, timing type) for library or database ingestion
+- `setup` and `health` subcommands for one-time token setup and environment checks
+
+## Install
+
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+First-time token setup (stores to `~/.config/lrc/config.json`, permissions locked to your user):
+
+```bash
+python lrc.py setup
+```
+
+Or supply a token per-run without saving it:
+
+```bash
+MUSIC_USER_TOKEN=xxxx python lrc.py <url>
+```
+
+Download lyrics:
+
+```bash
+python lrc.py https://music.apple.com/us/album/xxxx/123456
+```
+
+Skip the interactive format picker and write everything:
+
+```bash
+python lrc.py --format all <url>
+```
+
+Name the output to match a local audio file:
+
+```bash
+python lrc.py --for-audio "~/Music/01 Track Name.mp3" <url>
+```
+
+Write ISRC/metadata sidecars alongside the lyric files:
+
+```bash
+python lrc.py --meta <url>
+```
+
+Check your setup:
+
+```bash
+python lrc.py health
+```
+
+## Requirements
+
+- Python 3.10+
+- An active Apple Music subscription
+- `rich`, `InquirerPy` (optional: `pyfiglet` for the banner)
+
+## License
+
+MIT — see [LICENSE](LICENSE).

@@ -1,0 +1,20 @@
+[project]
+name = "lrc"
+version = "1.0.0"
+description = "Export timed lyrics from Apple Music"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+    "InquirerPy>=0.3.4",
+    "pyfiglet>=1.0",
+]
+
+[project.scripts]
+lrc = "lrc:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["lrc"]

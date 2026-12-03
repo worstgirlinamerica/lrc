@@ -1,8 +1,21 @@
-# lrc
+<p align="center">
+  <h1 align="center">LRC</h1>
+</p>
 
-A command-line tool that pulls word- or line-timed lyrics directly from Apple Music's catalog and exports them as standard lyric files.
+<p align="center">
+  <img src="https://img.shields.io/badge/Apple%20Music-Lyric%20Downloader-fa243c?style=flat-square&logo=applemusic&logoColor=ffffff&labelColor=555555" alt="Apple Music">
+  <img src="https://img.shields.io/badge/Lyric-TTML-5c5c5c?style=flat-square&labelColor=cccccc" alt="Lyric TTML Internal">
+  <img src="https://img.shields.io/badge/Enhanced-LRC-fa243c?style=flat-square&labelColor=555555" alt="Enhanced LRC">
+  <img src="https://img.shields.io/badge/License-MIT-68ac08?style=flat-square&labelColor=555555" alt="License">
+  <img src="https://img.shields.io/badge/Python-3670a0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python">
+  <img src="https://img.shields.io/badge/Word%20Timing-fa243c?style=flat-square" alt="Word Timing">
+  <img src="https://img.shields.io/badge/Raw%2C%20Line%2C%20%26%20Standard-LRC's-121212?style=flat-square&labelColor=f0d524" alt="LRC Types">
+</p>
 
-Not affiliated with Apple. Requires your own active Apple Music subscription (used only to authenticate your own requests — your token never leaves your machine). Intended for personal use.
+
+A command-line tool that pulls word / **syllable synced** or line-timed lyrics directly from Apple Music's catalog and exports them as standard lyric files.
+
+>  ```lrc``` is not affiliated with Apple and requires an active Apple Music subscription (used locally only to authenticate your own requests). Intended for personal use.
 
 ## Features
 

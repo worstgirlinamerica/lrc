@@ -4,16 +4,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Apple%20Music-Lyrics-fa243c?style=flat-square&logo=applemusic&logoColor=ffffff&labelColor=555555" alt="Apple Music">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776ab?style=flat-square&logo=python&logoColor=ffffff&labelColor=555555" alt="Python">
-  <img src="https://img.shields.io/badge/License-MIT-68ac08?style=flat-square&labelColor=555555" alt="License">
+  <img src="https://img.shields.io/badge/Apple%20Music-Lyric%20Downloader-fa243c?style=flat-square&logo=applemusic&logoColor=ffffff&labelColor=555555" alt="Apple Music" />
+  <img src="https://img.shields.io/badge/Python-3.10+-3776ab?style=flat-square&logo=python&logoColor=ffffff&labelColor=555555" alt="Python" />
+  <img src="https://img.shields.io/badge/License-MIT-68ac08?style=flat-square&labelColor=555555" alt="License" />
+  <img src="https://img.shields.io/badge/Word%20%26%20Line%20Timing-Supported-fa243c?style=flat-square&labelColor=555555" alt="Timing" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Enhanced%20LRC-Word%20Timed-fa243c?style=flat-square&labelColor=555555" alt="Enhanced LRC">
-  <img src="https://img.shields.io/badge/Line%20LRC-Standard-0a84ff?style=flat-square&labelColor=555555" alt="Line LRC">
-  <img src="https://img.shields.io/badge/Raw%20TTML-Original-ff8c00?style=flat-square&labelColor=555555" alt="Raw TTML">
-  <img src="https://img.shields.io/badge/Album%20Mode-Batch-8e44ad?style=flat-square&labelColor=555555" alt="Album Mode">
+  <img src="https://img.shields.io/badge/Enhanced%20LRC-Word%20Synced-fa243c?style=flat-square&labelColor=333333" alt="Enhanced LRC" />
+  <img src="https://img.shields.io/badge/Line%20LRC-Standard-0a84ff?style=flat-square&labelColor=333333" alt="Line LRC" />
+  <img src="https://img.shields.io/badge/Raw%20TTML-Apple%20Original-ff8c00?style=flat-square&labelColor=333333" alt="Raw TTML" />
+  <img src="https://img.shields.io/badge/Album%20Mode-Batch%20Download-8e44ad?style=flat-square&labelColor=333333" alt="Album Mode" />
 </p>
 
 ---

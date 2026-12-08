@@ -1,16 +1,22 @@
-# lrc
+<p align="center">
+  <h1 align="center">lrc</h1>
+  <p align="center">Pull word-timed lyrics from Apple Music and export them as LRC files.</p>
+</p>
 
-[![Python](https://img.shields.io/badge/python-3.10+-000000?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=000000)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=3DA639&labelColor=000000)](LICENSE)
-[![Apple Music](https://img.shields.io/badge/Apple%20Music-unofficial-000000?style=for-the-badge&logo=applemusic&logoColor=FA243C&labelColor=000000)](https://music.apple.com)
-[![Interface](https://img.shields.io/badge/interface-CLI-000000?style=for-the-badge&logo=gnometerminal&logoColor=4D4D4D&labelColor=000000)](#usage)
+<p align="center">
+  <img src="https://img.shields.io/badge/Apple%20Music-Lyrics-fa243c?style=flat-square&logo=applemusic&logoColor=ffffff&labelColor=555555" alt="Apple Music">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776ab?style=flat-square&logo=python&logoColor=ffffff&labelColor=555555" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-68ac08?style=flat-square&labelColor=555555" alt="License">
+</p>
 
-[![Format](https://img.shields.io/badge/format-Enhanced%20LRC-000000?style=for-the-badge&labelColor=000000&color=00BFA6)](#features)
-[![Format](https://img.shields.io/badge/format-Line%20LRC-000000?style=for-the-badge&labelColor=000000&color=0A84FF)](#features)
-[![Format](https://img.shields.io/badge/format-Raw%20TTML-000000?style=for-the-badge&labelColor=000000&color=FF8C00)](#features)
-[![Mode](https://img.shields.io/badge/batch-Album%20Mode-000000?style=for-the-badge&labelColor=000000&color=8E44AD)](#features)
+<p align="center">
+  <img src="https://img.shields.io/badge/Enhanced%20LRC-Word%20Timed-fa243c?style=flat-square&labelColor=555555" alt="Enhanced LRC">
+  <img src="https://img.shields.io/badge/Line%20LRC-Standard-0a84ff?style=flat-square&labelColor=555555" alt="Line LRC">
+  <img src="https://img.shields.io/badge/Raw%20TTML-Original-ff8c00?style=flat-square&labelColor=555555" alt="Raw TTML">
+  <img src="https://img.shields.io/badge/Album%20Mode-Batch-8e44ad?style=flat-square&labelColor=555555" alt="Album Mode">
+</p>
 
-A command-line tool that pulls word- or line-timed lyrics directly from Apple Music's catalog and exports them as standard lyric files.
+---
 
 Not affiliated with Apple. Requires your own active Apple Music subscription (used only to authenticate your own requests — your token never leaves your machine). Intended for personal use.
 

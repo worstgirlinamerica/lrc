@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">lrc</h1>
-  <p align="center">Pull word-timed lyrics from Apple Music and export them as LRC files.</p>
+  <p align="center">Pull many types of timed lyrics from Apple Music and export them as LRC or TTML files.</p>
 </p>
 
 <p align="center">
@@ -12,29 +12,23 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Enhanced%20LRC-Word%20Synced-fa243c?style=flat-square&labelColor=333333" alt="Enhanced LRC" />
-  <img src="https://img.shields.io/badge/Line%20LRC-Standard-0a84ff?style=flat-square&labelColor=333333" alt="Line LRC" />
-  <img src="https://img.shields.io/badge/Raw%20TTML-Apple%20Original-ff8c00?style=flat-square&labelColor=333333" alt="Raw TTML" />
-  <img src="https://img.shields.io/badge/Album%20Mode-Batch%20Download-8e44ad?style=flat-square&labelColor=333333" alt="Album Mode" />
+  <img src="https://img.shields.io/badge/Raw%20TTML-Apple%20Internal-ff8c00?style=flat-square&labelColor=333333" alt="Raw TTML" />
 </p>
 
 ---
 
-Not affiliated with Apple. Requires your own active Apple Music subscription (used only to authenticate your own requests — your token never leaves your machine). Intended for personal use.
+> Not affiliated with Apple. Requires your own active Apple Music subscription (used only to authenticate your own requests — your token never leaves your machine). Intended for personal use.
 
 ## Features
 
-- Accepts any `music.apple.com` song or album URL
-- Auto-discovers Apple's current web catalog token — no manual digging required
-- Authenticates with your own Apple Music user token, stored locally only
-- Exports three formats:
+- Accepts any `music.apple.com` song OR album URL
+- Live Apple web token discovery
+- Export three formats:
   - **Enhanced LRC** — word-by-word timestamps (when Apple provides word/syllable sync)
   - **Line LRC** — standard line-by-line timestamps
   - **Raw TTML** — Apple's original timed-text markup, unmodified
 - **Album mode** — batch-downloads every track with a live progress bar and a results summary (timing type, ISRC, per-track success/failure)
 - **Single-track mode** — verbose breakdown: artist, ISRC, timing type, line/segment counts, export audit table
-- `--for-audio <file>` — names the output to match an existing local audio file, so media players auto-pair it
-- `--meta` — writes a JSON sidecar per track (ISRC, Apple catalog ID, artist/title/album, disc/track number, timing type) for library or database ingestion
-- `setup` and `health` subcommands for one-time token setup and environment checks
 
 ## Install
 
@@ -95,6 +89,11 @@ Check your setup:
 ```bash
 lrc health
 ```
+
+## Flags
+- `--for-audio <file>` names the output to match an existing local audio file
+- `--meta` — writes a JSON sidecar per track (ISRC, Apple catalog ID, artist/title/album, disc/track number, timing type) for library or database ingestion
+- `setup` and `health` subcommands for one-time token setup and environment checks
 
 ## Requirements
 
